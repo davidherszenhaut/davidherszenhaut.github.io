@@ -1,6 +1,7 @@
 remote_theme: academicpages/academicpages.github.io@v0.8.4
 
 locale: "en-US"
+site_theme: "default"
 title: "Home"
 title_separator: "-"
 name: &name "David Herszenhaut"

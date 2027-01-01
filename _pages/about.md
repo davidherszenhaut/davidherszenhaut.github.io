@@ -1,14 +1,12 @@
 ---
 permalink: /
-title: "David Herszenhaut"
+title: "Hello, my name is David."
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
   - /
 ---
-
-## Hello, my name is David.
 
 I am a software engineer working at [Automated Logic](http://automatedlogic.com/) and a graduate of the Georgia Institute of Technology (B.Sc. in Computer Science). I enjoy making music, reading fantasy novels, going to concerts, and building things.
 

@@ -1,7 +1,7 @@
-remote_theme: academicpages/academicpages.github.io@v0.9
+remote_theme: academicpages/academicpages.github.io@v0.8.4
 
 locale: "en-US"
-title: "David Herszenhaut"
+title: "Portfolio"
 title_separator: "-"
 name: &name "David Herszenhaut"
 description: &description "My personal website!"
@@ -21,7 +21,7 @@ author:
   github: "davidherszenhaut"
   linkedin: "davidherszenhaut"
   youtube: "OvertakeMusicChannel"
-  bandcamp: "https://overtakemusicchannel.bandcamp.com/"
+  bandcamp: "overtakemusicchannel"
 
 breadcrumbs: false
 future: false

@@ -157,10 +157,10 @@
         <li><a href="https://www.youtube.com/@{{ author.youtube }}"><i class="fab fa-fw fa-youtube icon-pad-right" aria-hidden="true"></i>YouTube</a></li>
       {% endif %}
       {% if author.bandcamp %}
-        <li><a href="{{ author.bandcamp }}"><i class="fab fa-fw fa-bandcamp" aria-hidden="true"></i> Bandcamp</a></li>
+        <li><a href="https://{{ author.bandcamp }}.bandcamp.com/"><i class="fab fa-fw fa-bandcamp icon-pad-right" aria-hidden="true"></i>Bandcamp</a></li>
       {% endif %}
       {% if author.zhihu %}
-      <li><a href="https://www.zhihu.com/people/{{ author.zhihu }}"><i class="fab fa-fw fa-zhihu icon-pad-right" aria-hidden="true"></i>Zhihu</a></li>
+        <li><a href="https://www.zhihu.com/people/{{ author.zhihu }}"><i class="fab fa-fw fa-zhihu icon-pad-right" aria-hidden="true"></i>Zhihu</a></li>
       {% endif %}      
     </ul>
   </div>
